@@ -180,6 +180,9 @@ dlassets.xboxlive.com dlassets.xboxlive.com.edgesuite.net
 dlassets.xboxlive.com.delivery.microsoft.com dlassets.xboxlive.com.edgesuite.net
 xbx-dlassets-net.trafficmanager.net dlassets.xboxlive.com.edgesuite.net
 
+assets-srvs.xboxlive.com assets-srvs-apac.delivery.microsoft.com
+assets-srvs-net.trafficmanager.net assets-srvs-apac.delivery.microsoft.com
+
 assets1.xboxlive.com assets1.xboxlive.com.edgesuite.net
 assets1.xboxlive.com.delivery.microsoft.com assets1.xboxlive.com.edgesuite.net
 xbx-f-net.trafficmanager.net assets1.xboxlive.com.edgesuite.net

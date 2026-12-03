@@ -1,0 +1,1 @@
+assets-srvs-apac.delivery.microsoft.com. 86400 IN SRV 0 1000 80 assets1.xboxlive.com.

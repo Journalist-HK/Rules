@@ -228,6 +228,7 @@ steamstatic.com.8686c.com
 # 阿里云
 full:lv.queniujq.cn
 full:client-update.queniuqe.com
+full:clientconfig.queniuqe.com
 full:xz.hzywinf.com
 full:xz.pphimalayanrt.com
 full:xz.sycontroller.com

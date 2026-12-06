@@ -105,6 +105,7 @@ gdax.com
 gemini.com
 gfycat.com
 globaltrust.eu
+gltjp.com
 go-to-library.sk
 go-vpn.com
 googlepages.com
@@ -124,6 +125,7 @@ indiatimes.com
 infura.io
 inkl.com
 interactivebrokers.com.hk
+istockphoto.com
 iwanlab.com
 jav.guru
 jkforum.net
@@ -154,6 +156,7 @@ merlinblog.xyz
 messari.io
 meta.ai
 meta.com
+metacast.app
 mexc.com
 mikanani.me
 miobt.com
@@ -196,6 +199,7 @@ pndsn.com
 politicalcompass.org
 pornworks.com
 qbittorrent.org
+qgcmz.com
 qobuz.com
 qooapp.net
 qoo-app.com
@@ -275,6 +279,7 @@ xinmeitulu.com
 xfastest.com
 xfsub.org
 xvideos.red
+xyc.ai
 yodobashi.com
 zenmarket.jp
 zerion.io

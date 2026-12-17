@@ -2,7 +2,7 @@ regexp:^(dualstack\.)?b\.sni\.(global|us-eu)\.fastly\.net$ 146.75.94.33 151.101.
 regexp:^(dualstack\.)?c\.sni\.(global|us-eu)\.fastly\.net$ 151.101.198.49
 regexp:^(dualstack\.)?d\.sni\.(global|us-eu)\.fastly\.net$ 199.232.194.133
 regexp:^(dualstack\.)?e\.sni\.(global|us-eu)\.fastly\.net$ 2a04:4e42:a::729
-regexp:^(dualstack\.)?g\.sni\.(global|us-eu)\.fastly\.net$ 151.101.50.114
+regexp:^(dualstack\.)?g\.sni\.(global|us-eu)\.fastly\.net$ 146.75.50.114
 regexp:^(dualstack\.)?h\.sni\.(global|us-eu)\.fastly\.net$ 146.75.93.79
 regexp:^(dualstack\.)?j\.sni\.(global|us-eu)\.fastly\.net$ 146.75.94.132
 regexp:^(dualstack\.)?k\.sni\.(global|us-eu)\.fastly\.net$ 146.75.94.137
@@ -200,8 +200,8 @@ ohttp-relay1.fastly-edge.com 199.232.211.52
 ohttp-relay2.fastly-edge.com 199.232.211.52
 waterfox-ohttp-relay.fastly-edge.com 199.232.211.52
 
-egdownload.fastly-edge.com 151.101.50.114
-ipv4.egdownload.fastly-edge.com 151.101.50.114
+egdownload.fastly-edge.com 146.75.50.114
+ipv4.egdownload.fastly-edge.com 146.75.50.114
 
 google-ohttp-relay-join-dev.fastly-edge.com 151.101.51.22
 google-ohttp-relay-query-dev.fastly-edge.com 151.101.51.22
@@ -328,7 +328,7 @@ dualstack.osff.map.fastly.net 2a04:4e42:a::729
 osff.map.fastly.net 2a04:4e42:a::729
 
 domain:buzzfeed.map.fastly.net 151.101.198.2
-buzzfeed2.map.fastly.net 151.101.50.114
+buzzfeed2.map.fastly.net 146.75.50.114
 
 pin.ceros.map.fastly.net 146.75.94.51
 
@@ -635,11 +635,11 @@ jumptoon.com 151.101.49.91
 jumptoon.map.fastly.net 151.101.49.91
 
 console.test.boost.jwplayer.com 151.101.197.195
-hook.jwplayer.com 151.101.50.114
-assets-jpcust.jwpsrv.com 151.101.50.114
-ssl.p.jwpcdn.com 151.101.50.114
-p.jwpcdn.com 151.101.50.114
-jwplayer-dualstack.map.fastly.net 151.101.50.114
+hook.jwplayer.com 146.75.50.114
+assets-jpcust.jwpsrv.com 146.75.50.114
+ssl.p.jwpcdn.com 146.75.50.114
+p.jwpcdn.com 146.75.50.114
+jwplayer-dualstack.map.fastly.net 146.75.50.114
 
 cdn.kernel.org 151.101.49.176
 docs.kernel.org 199.232.194.133
@@ -762,9 +762,9 @@ test.cnet.com 151.101.50.154
 www.cnet.com 151.101.50.154
 mt-rv.map.fastly.net 151.101.50.154
 
-hawk.musicradar.com 151.101.50.114
-www.musicradar.com 151.101.50.114
-musicradar.com 151.101.50.114
+hawk.musicradar.com 146.75.50.114
+www.musicradar.com 146.75.50.114
+musicradar.com 146.75.50.114
 
 cdn-fastly.obsproject.com 151.101.49.91
 
@@ -889,6 +889,13 @@ dualstack.paypal-dynamic-cdn.map.fastly.net 151.101.51.1
 paypal-dynamic-cdn.map.fastly.net 151.101.51.1
 paypal-dynamic.map.fastly.net 151.101.49.21
 paypal.map.fastly.net 199.232.194.133
+
+hawk.pcgamer.com 146.75.50.114
+hawky.pcgamer.com 146.75.50.114
+m.pcgamer.com 146.75.50.114
+stories.pcgamer.com 146.75.50.114
+www.pcgamer.com 146.75.50.114
+pcgamer.com 146.75.50.114
 
 web.periscope.map.fastly.net 151.101.198.118
 periscope.map.fastly.net 151.101.198.118
@@ -1016,10 +1023,10 @@ shared.valve.map.fastly.net 199.232.211.52
 client-update.fastly.steamstatic.com 199.232.211.82
 valve.map.fastly.net 199.232.211.82
 
-global.techradar.com 151.101.50.114
-hawk.techradar.com 151.101.50.114
-www.techradar.com 151.101.50.114
-techradar.com 151.101.50.114
+global.techradar.com 146.75.50.114
+hawk.techradar.com 146.75.50.114
+www.techradar.com 146.75.50.114
+techradar.com 146.75.50.114
 
 staging.techrepublic.com 151.101.49.91
 www.techrepublic.com 151.101.49.91
@@ -1074,16 +1081,16 @@ prod.vox.map.fastly.net 151.101.48.124
 walmart-nosni.map.fastly.net 146.75.93.74
 walmart.map.fastly.net 199.232.194.133
 
-demo.yubico.com 151.101.50.114
-developers.yubico.com 151.101.50.114
-docs.yubico.com 151.101.50.114
-downloads.yubico.com 151.101.50.114
-email.pr.yubico.com 151.101.50.114
-fastly-www.stage.yubico.com 151.101.50.114
-forum.yubico.com 151.101.50.114
-www.yubico.com 151.101.50.114
-wwyk.yubico.com 151.101.50.114
-yubico.com 151.101.50.114
+demo.yubico.com 146.75.50.114
+developers.yubico.com 146.75.50.114
+docs.yubico.com 146.75.50.114
+downloads.yubico.com 146.75.50.114
+email.pr.yubico.com 146.75.50.114
+fastly-www.stage.yubico.com 146.75.50.114
+forum.yubico.com 146.75.50.114
+www.yubico.com 146.75.50.114
+wwyk.yubico.com 146.75.50.114
+yubico.com 146.75.50.114
 resources.yubico.com 2a04:4e42:a::729
 
 b.cdnst.net 151.101.198.219

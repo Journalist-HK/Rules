@@ -52,6 +52,7 @@ celer.network
 ch-werner.de
 chii.in
 chinaaction.org
+chroniclejournal.com
 churchofjesuschrist.org
 cia.gov
 clockwise.ee
@@ -104,6 +105,7 @@ fril.jp
 gamerant.com
 gamma.app
 gdax.com
+geckoterminal.com
 gemini.com
 gfycat.com
 globaltrust.eu
@@ -165,6 +167,7 @@ miobt.com
 mocortech.com
 models.dev
 moengage.com
+morpho.org
 mouser.tw
 muse.ai
 musixmatch.com
@@ -191,6 +194,7 @@ osl.com
 ourdream.ai
 outlookindia.com
 pancakeswap.info
+paragraph.com
 patreonusercontent.com
 perchance.org
 pexpay.com
@@ -226,6 +230,7 @@ singtao.tv
 sleazyfork.org
 snap-dev.net
 snapchat.com
+sofi.com
 softonic.cn
 soundon.fm
 ssrtool.us

@@ -55,6 +55,7 @@ chinaaction.org
 chroniclejournal.com
 churchofjesuschrist.org
 cia.gov
+clash.md
 clockwise.ee
 coinbase.com
 coindesk.com
@@ -306,6 +307,7 @@ dmhy.anoneko.com
 en.softonic.com
 gamefaqs.gamespot.com
 gateway.irys.xyz
+gh.llkk.cc
 images.prismic.io
 json2.dcinside.com
 nexus-websocket-a.intercom.io

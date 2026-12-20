@@ -75,6 +75,7 @@ dala8.xyz
 dealmoon.co.uk
 defillama.com
 denpasoft.com
+derive.xyz
 dexscreener.com
 dextools.io
 digg.com
@@ -297,6 +298,8 @@ api.ffbbbdc6d3c353211fe2ba39c9f744cd.com
 api.ipify.org
 api.jsonsilo.com
 api.unisvg.com
+app.aevo.xyz
+app.gammaswap.com
 full:app.hyperliquid.xyz
 full:app.hyperswap.exchange
 a.basemaps.cartocdn.com

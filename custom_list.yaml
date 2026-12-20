@@ -296,6 +296,8 @@ payload:
   - 'api.ipify.org'
   - '+.api.jsonsilo.com'
   - '+.api.unisvg.com'
+  - '+.app.aevo.xyz'
+  - '+.app.gammaswap.com'
   - 'app.hyperswap.exchange'
   - '+.a.basemaps.cartocdn.com'
   - '*.b-cdn.net'

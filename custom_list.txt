@@ -17,6 +17,7 @@ aomedia.org
 apnic.net
 arkm.com
 armorgames.com
+arweave.net
 asterdex.com
 atomicwallet.io
 audio.com
@@ -264,8 +265,6 @@ traderjoexyz.com
 trouter.io
 trustwallet.com
 twitchsvc.net
-vlike.work
-vpsxb.net
 udomain.hk
 ulifestyle.com.hk
 uniswap.org
@@ -274,9 +273,12 @@ uscardforum.com
 uscnpm.com
 usdc.com
 v2ph.com
+vlike.work
+vpsxb.net
 vuze.com
 walletconnect.com
 wa.me
+wbtc.network
 web3modal.com
 wiki2.org
 wikiquote.org
@@ -313,6 +315,7 @@ gamefaqs.gamespot.com
 gateway.irys.xyz
 gh.llkk.cc
 images.prismic.io
+ipfs.filebase.io
 json2.dcinside.com
 nexus-websocket-a.intercom.io
 full:nitrous.motortrend.com
